@@ -1,0 +1,10 @@
+#ignore catkin build folders
+build/
+devel/
+.catkin_workspace
+
+.vscode
+
+#Catkin custom files
+CATKIN_IGNORE
+
